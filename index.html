@@ -6,40 +6,83 @@
   <meta name="theme-color" content="#100e15">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Build an eight-card deck, break bridges and besiege your opponent’s castle in Lanedark for iPhone.">
-  <title>Lanedark · Real-time strategy for iPhone</title>
+  <title>Lanedark · An iPhone game by Alder Lips</title>
   <link rel="icon" type="image/png" href="./icon.png">
-  <link rel="stylesheet" href="./style.css">
-  <script defer src="./gallery.js"></script>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script defer src="./gallery.js?v=2"></script>
 </head>
-<body>
+<body class="front">
   <header>
-    <a class="brand" href="./" aria-current="page"><img alt="" src="./icon.png" width="43" height="43">Lanedark</a>
+    <a class="brand" href="./" aria-current="page"><img alt="" src="./icon.png" width="43" height="43"><span>Lanedark</span></a>
     <nav aria-label="Main">
       <a href="./support/">Support</a>
       <a href="./privacy/">Privacy</a>
     </nav>
   </header>
-  <main class="hero">
-  <div>
-    <p class="eyebrow">Real-time strategy for iPhone</p>
-    <h1>Break bridges.<span>Take castles.</span></h1>
-    <p class="description">Your opponent just sent a squad across the river. Drop the bridge beneath them, set the bank on fire, or push for their castle in the other lane.</p>
-    <div class="actions">
-      <a class="button" href="./support/">Player support</a>
-      <a href="./privacy/">Privacy policy</a>
+  <main class="home">
+    <h1 aria-label="Lanedark"><svg class="wordmark" aria-hidden="true" viewBox="0 0 50 7" fill="currentColor"><path d="M0 0h2v1h-2zM0 1h2v1h-2zM0 2h2v1h-2zM0 3h2v1h-2zM0 4h2v1h-2zM0 5h2v1h-2zM0 6h5v1h-5zM7 0h3v1h-3zM6 1h2v1h-2zM9 1h2v1h-2zM6 2h2v1h-2zM9 2h2v1h-2zM6 3h5v1h-5zM6 4h2v1h-2zM9 4h2v1h-2zM6 5h2v1h-2zM9 5h2v1h-2zM6 6h2v1h-2zM9 6h2v1h-2zM12 0h2v1h-2zM16 0h2v1h-2zM12 1h3v1h-3zM16 1h2v1h-2zM12 2h3v1h-3zM16 2h2v1h-2zM12 3h6v1h-6zM12 4h2v1h-2zM15 4h3v1h-3zM12 5h2v1h-2zM15 5h3v1h-3zM12 6h2v1h-2zM16 6h2v1h-2zM19 0h5v1h-5zM19 1h2v1h-2zM19 2h2v1h-2zM19 3h4v1h-4zM19 4h2v1h-2zM19 5h2v1h-2zM19 6h5v1h-5zM25 0h4v1h-4zM25 1h2v1h-2zM28 1h2v1h-2zM25 2h2v1h-2zM28 2h2v1h-2zM25 3h2v1h-2zM28 3h2v1h-2zM25 4h2v1h-2zM28 4h2v1h-2zM25 5h2v1h-2zM28 5h2v1h-2zM25 6h4v1h-4zM32 0h3v1h-3zM31 1h2v1h-2zM34 1h2v1h-2zM31 2h2v1h-2zM34 2h2v1h-2zM31 3h5v1h-5zM31 4h2v1h-2zM34 4h2v1h-2zM31 5h2v1h-2zM34 5h2v1h-2zM31 6h2v1h-2zM34 6h2v1h-2zM37 0h5v1h-5zM37 1h2v1h-2zM41 1h2v1h-2zM37 2h2v1h-2zM41 2h2v1h-2zM37 3h5v1h-5zM37 4h4v1h-4zM37 5h2v1h-2zM40 5h2v1h-2zM37 6h2v1h-2zM41 6h2v1h-2zM44 0h2v1h-2zM48 0h2v1h-2zM44 1h2v1h-2zM48 1h2v1h-2zM44 2h2v1h-2zM47 2h2v1h-2zM44 3h4v1h-4zM44 4h2v1h-2zM47 4h2v1h-2zM44 5h2v1h-2zM48 5h2v1h-2zM44 6h2v1h-2zM48 6h2v1h-2z"/></svg></h1>
+    <p class="byline">An iPhone game by <a href="mailto:alder.lips@gmail.com">Alder Lips</a></p>
+    <div class="river" role="group" aria-label="Try the bridges">
+      <button type="button" class="bridge left" aria-label="Blow up the left bridge under your knight" data-side="left"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <path fill="#0b0c1a" d="M12 0h8v3h4v1h3V2h4v17h1v5h-2v4h-5v-4h-2v7H9v-7H4v-9h3V8H5V3h4v1h3z"/>
+  <path fill="#d32242" d="M14 0h4v5h-4zM10 15h12v11H10zM5 16h6v5H5zM21 16h6v5h-6z"/>
+  <path fill="#ff6374" d="M15 0h2v3h-2zM6 16h4v1H6zM22 16h4v1h-4z"/>
+  <path fill="#8589ae" d="M8 6h16v6H8zM27 3h3v17h-3zM11 27h4v2h-4zM17 27h4v2h-4z"/>
+  <path fill="#e0e5fa" d="M8 6h16v4H8zM10 4h12v2H10zM27 3h2v16h-2z"/>
+  <path fill="#fff" d="M10 5h11v1H10zM27 3h1v12h-1zM10 12h4v3h-4zM18 12h4v3h-4z"/>
+  <path fill="#ef3c41" d="M12 12h2v3h-2zM20 12h2v3h-2z"/>
+  <path fill="#ffc349" d="M6 4h2v3H6zM24 4h2v3h-2zM14 17h4v9h-4zM10 15h12v1H10zM25 20h6v2h-6z"/>
+  <path fill="#761c3b" d="M10 23h12v2H10zM6 20h4v1H6zM22 20h4v1h-4z"/>
+</svg></button>
+      <button type="button" class="bridge right" aria-label="Blow up the right bridge under the skeletons" data-side="right"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <path fill="#0c0b18" d="M9 2h14v2h2v12h-3v2h3V6h5v15h1v4h-5v3h-3v-6h-1v8h-5v-5h-2v5H9v-8H6v-5h4v-1H7V4h2z"/>
+  <path fill="#bba78d" d="M8 5h16v10H8zM10 4h12v12H10zM10 18h12v2H10zM11 21h10v2H11zM11 24h4v4h-4zM17 24h4v4h-4z"/>
+  <path fill="#fff3dc" d="M8 5h15v8H8zM10 3h12v11H10zM11 18h10v1H11zM11 21h10v1H11zM15 16h2v8h-2zM7 18h2v3H7zM23 18h2v3h-2z"/>
+  <path fill="#131225" d="M10 8h4v4h-4zM18 8h4v4h-4zM15 11h2v2h-2zM12 14h1v2h-1zM15 14h1v2h-1zM18 14h1v2h-1z"/>
+  <path fill="#ff4e3e" d="M11 9h2v2h-2zM19 9h2v2h-2z"/>
+  <path fill="#a5adce" d="M26 7h3v15h-3z"/>
+  <path fill="#eefaff" d="M26 7h1v14h-1zM27 9h1v5h-1z"/>
+  <path fill="#dc912e" d="M25 22h5v2h-5z"/>
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <path fill="#0c0b18" d="M9 2h14v2h2v12h-3v2h3V6h5v15h1v4h-5v3h-3v-6h-1v8h-5v-5h-2v5H9v-8H6v-5h4v-1H7V4h2z"/>
+  <path fill="#bba78d" d="M8 5h16v10H8zM10 4h12v12H10zM10 18h12v2H10zM11 21h10v2H11zM11 24h4v4h-4zM17 24h4v4h-4z"/>
+  <path fill="#fff3dc" d="M8 5h15v8H8zM10 3h12v11H10zM11 18h10v1H11zM11 21h10v1H11zM15 16h2v8h-2zM7 18h2v3H7zM23 18h2v3h-2z"/>
+  <path fill="#131225" d="M10 8h4v4h-4zM18 8h4v4h-4zM15 11h2v2h-2zM12 14h1v2h-1zM15 14h1v2h-1zM18 14h1v2h-1z"/>
+  <path fill="#ff4e3e" d="M11 9h2v2h-2zM19 9h2v2h-2z"/>
+  <path fill="#a5adce" d="M26 7h3v15h-3z"/>
+  <path fill="#eefaff" d="M26 7h1v14h-1zM27 9h1v5h-1z"/>
+  <path fill="#dc912e" d="M25 22h5v2h-5z"/>
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <path fill="#0c0b18" d="M9 2h14v2h2v12h-3v2h3V6h5v15h1v4h-5v3h-3v-6h-1v8h-5v-5h-2v5H9v-8H6v-5h4v-1H7V4h2z"/>
+  <path fill="#bba78d" d="M8 5h16v10H8zM10 4h12v12H10zM10 18h12v2H10zM11 21h10v2H11zM11 24h4v4h-4zM17 24h4v4h-4z"/>
+  <path fill="#fff3dc" d="M8 5h15v8H8zM10 3h12v11H10zM11 18h10v1H11zM11 21h10v1H11zM15 16h2v8h-2zM7 18h2v3H7zM23 18h2v3h-2z"/>
+  <path fill="#131225" d="M10 8h4v4h-4zM18 8h4v4h-4zM15 11h2v2h-2zM12 14h1v2h-1zM15 14h1v2h-1zM18 14h1v2h-1z"/>
+  <path fill="#ff4e3e" d="M11 9h2v2h-2zM19 9h2v2h-2z"/>
+  <path fill="#a5adce" d="M26 7h3v15h-3z"/>
+  <path fill="#eefaff" d="M26 7h1v14h-1zM27 9h1v5h-1z"/>
+  <path fill="#dc912e" d="M25 22h5v2h-5z"/>
+</svg></button>
     </div>
-  </div>
-  <figure>
-    <img src="./battle.jpg" width="1206" height="2622" alt="Snow-covered battlefield with two bridges and opposing castles">
-    <figcaption class="gallery-nav" hidden>
-      <button type="button" aria-pressed="true" data-src="./battle.jpg" data-alt="Snow-covered battlefield with two bridges and opposing castles">Battle</button>
-      <button type="button" aria-pressed="false" data-src="./deck.jpg" data-alt="Eight cards in the starter deck">Deck</button>
-      <button type="button" aria-pressed="false" data-src="./trials.jpg" data-alt="The six Map Trials on iPhone">Map Trials</button>
-    </figcaption>
-  </figure>
-</main>
+    <div class="outcome" aria-live="polite">
+      <p id="result">Three skeletons are crossing the river. <strong>Tap a bridge to blow it up.</strong></p>
+      <button type="button" id="reset" hidden>Rebuild the bridge</button>
+    </div>
+    <section class="about">
+      <h2>How to play</h2>
+      <div>
+        <p>Pick eight cards and play a friend or a ranked match. Take down a tower to get a shot at the castle.</p>
+        <p>You can also put Hell Oil on a bridge and light it with Thunder. Just wait for your own troops to get across first.</p>
+      </div>
+    </section>
+    <div class="screens">
+      <a href="./battle.jpg"><img src="./battle.jpg" width="1206" height="2622" alt="Snow battle"></a>
+      <a href="./deck.jpg"><img src="./deck.jpg" width="1206" height="2622" alt="Starter deck" loading="lazy"></a>
+      <a href="./trials.jpg"><img src="./trials.jpg" width="1206" height="2622" alt="Map Trials" loading="lazy"></a>
+    </div>
+  </main>
   <footer>
     <span>© 2026 Alder Lips</span>
+    <a href="./support/">Player support</a>
     <a href="mailto:alder.lips@gmail.com">alder.lips@gmail.com</a>
   </footer>
 </body>

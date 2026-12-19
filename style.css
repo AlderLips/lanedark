@@ -13,8 +13,7 @@
 * { box-sizing: border-box }
 body {
   margin: 0;
-  background: radial-gradient(ellipse at 74% 42%, #5f233751, transparent 53%),
-              radial-gradient(ellipse at 15% 0, #46192555, transparent 38%);
+  background: #101320;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
@@ -23,74 +22,90 @@ a { color: var(--gold); text-underline-offset: .21em }
 a:hover { color: white }
 :focus-visible { outline: 3px solid #ffc981; outline-offset: 5px }
 header, footer, main { width: min(1120px, 88%); margin-inline: auto }
-header, footer, nav, .brand, .actions, .gallery-nav { display: flex; align-items: center }
+header, footer, nav, .brand { display: flex; align-items: center }
 header, footer { justify-content: space-between; gap: .75rem; flex-wrap: wrap }
 header { padding: 1.15rem 0; border-bottom: 1px solid var(--line) }
 .brand {
   color: var(--ink);
   text-decoration: none;
   gap: .64rem;
-  font: 700 1.25rem/1 Georgia, serif;
-  letter-spacing: .075em;
-  text-transform: uppercase;
+  font: 600 1rem/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 .brand img { width: 43px; height: 43px; border-radius: 23%; image-rendering: pixelated }
 nav { gap: clamp(1rem, 3vw, 2rem); font-size: .92rem }
 nav a, footer a { text-decoration: none; color: var(--muted) }
 nav [aria-current] { color: var(--gold) }
 footer { margin-top: auto; padding: 1.35rem 0 1.65rem; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted) }
-h1, h2 { font-family: Georgia, "Times New Roman", serif; text-wrap: balance }
-h1 { margin: 0; font-size: clamp(2.65rem, 7vw, 5rem); line-height: 1.02; letter-spacing: -.05em }
-h2 { font-size: 1.48rem; line-height: 1.23; margin: 2rem 0 .45rem; letter-spacing: -.02em }
-p, li { color: var(--muted); margin: .55rem 0 1rem }
+h1, h2 { font-family: inherit; text-wrap: balance }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.02; letter-spacing: -.05em }
+h2 { font-size: 1.21rem; line-height: 1.23; margin: 2rem 0 .45rem; letter-spacing: -.02em }
+p, li { color: #cbd0de; margin: .55rem 0 1rem }
 strong { color: var(--ink) }
 ul { padding-left: 1.25rem; margin-block: .6rem }
 li::marker { color: var(--gold) }
-.eyebrow {
-  font: bold .76rem/1.55 ui-monospace, Menlo, monospace;
-  color: var(--gold);
-  letter-spacing: .11em;
-  text-transform: uppercase;
-  margin: 0 0 1rem;
-}
-.hero { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; flex: 1; padding-block: 2.4rem; gap: 2rem }
-.hero h1 { font-size: clamp(3rem, 7.25vw, 5.85rem); line-height: .99 }
-.hero h1 span { color: #ff886a; display: block }
-.hero .description { font-size: clamp(1rem, 1.55vw, 1.17rem); max-width: 26rem; margin: 1.45rem 0 1.65rem }
-.actions { gap: 1.4rem; flex-wrap: wrap; font-size: .95rem }
 .button { display: inline-block; font-size: .95rem; padding: .8rem 1.3rem; text-decoration: none; background: var(--gold); color: #251619; font-weight: 700; border-radius: 7px; box-shadow: inset 0 -3px #a6653b }
 .button:hover { background: #ffcf96; color: #130b0f }
 [hidden] { display: none !important }
-figure { margin: 0; position: relative; isolation: isolate; display: grid; justify-items: center; gap: 1.3rem }
-figure::before {
-  content: ""; z-index: -1; position: absolute; inset: 3% 0 9%;
-  background: radial-gradient(ellipse, #ad434b91, #9e36413d 49%, transparent 70%);
+
+
+.front header, .front footer, .home { width: min(94%, 960px) }
+.front header { border: 0; padding-block: .8rem }
+.front header nav { font-weight: 500 }
+.front header nav a, .front footer a { color: #e7e7f6 }
+.front header nav a:hover, .front footer a:hover { text-decoration: underline }
+.front footer { margin-top: 2.5rem }
+.home { text-align: center }
+.wordmark { width: min(88%, 595px); height: auto; display: block; margin-inline: auto; color: #ffefd1; filter: drop-shadow(0 5px #a85545) drop-shadow(0 3px #442437) }
+.home h1 { margin: clamp(1.75rem,4vw,3rem) 0 1.4rem }
+.byline { color: #ccd0e1; margin: 0 0 2rem; font-size: .99rem }
+.byline a { color: inherit; text-decoration-color: #83889d }
+.river {
+  position: relative; overflow: hidden; aspect-ratio: 3.45;
+  background: #424a70 url("./battle.jpg") 50% 47.15% / 105% auto no-repeat;
+  image-rendering: pixelated; isolation: isolate;
+  border-block: 4px solid #060911;
 }
-figure img {
-  width: auto;
-  height: clamp(450px, 62svh, 650px);
-  border-radius: 12% / 5.5%;
-  box-shadow: 0 0 0 6px #060509, 0 0 0 8px #705760, 0 16px 42px #050409bb;
+.bridge {
+  position: absolute; top: 0; height: 100%; width: 29%; padding: 0;
+  background: transparent; border: 0; cursor: crosshair;
+  display: grid; place-items: center; touch-action: manipulation;
 }
-.gallery-nav { gap: .3rem; justify-content: center; flex-wrap: wrap }
-button {
-  background: none;
-  border: 0;
-  padding: .65rem .68rem;
-  color: var(--muted);
-  cursor: pointer;
-  font-family: inherit;
-  font-weight: 600;
-  min-height: 44px;
-  font-size: .85rem;
-  border-bottom: 2px solid transparent;
+.bridge.left { left: 9% }
+.bridge.right { right: 9% }
+.bridge svg { width: 34%; position: absolute; filter: drop-shadow(0 5px 0 #090e265e); z-index: 1 }
+.right svg { width: 28% }
+.right svg:first-child { transform: translate(-43%, -43%) scaleX(-1) }
+.right svg:nth-child(2) { transform: translate(37%, -19%) scaleX(-1) }
+.right svg:nth-child(3) { transform: translate(-10%, 46%) scaleX(-1) }
+.bridge:focus-visible { outline: 3px dashed #fff3da; outline-offset: -6px }
+@media (hover: hover) {
+  .bridge:enabled:hover svg { filter: drop-shadow(0 0 5px #ffdb82) }
 }
-button:hover { color: white }
-button[aria-pressed=true] { border-color: var(--gold); color: var(--gold) }
+.bridge:disabled { cursor: default }
+.bridge.gone svg { display: none }
+.bridge.gone::after {
+  content: ""; width: 50%; height: 38%; position: absolute; top: 31%;
+  background: #10162b url("./battle.jpg") 37% 47.4% / 724% auto no-repeat;
+  clip-path: polygon(0 2%, 25% 2%, 25% 11%, 53% 11%, 53% 0, 76% 0, 76% 8%, 100% 8%, 100% 97%, 67% 97%, 67% 89%, 43% 89%, 43% 98%, 17% 98%, 17% 88%, 0 88%);
+}
+.bridge.gone::before {
+  content: ""; z-index: 2; position: absolute; width: 4%; aspect-ratio: 1; background: #d3f6ff;
+  box-shadow: -2em -1em #9be0ff, 1em .3em #8ac1f3, .5em -1em #efffff, -1em .6em #d3fdff, 2em -.7em #90dcff;
+}
+.outcome { padding: 1.05rem 0 1.35rem; min-height: 6.4rem }
+.outcome p { margin: 0; color: #d6daed; text-wrap: pretty }
+.outcome strong { color: #ffda84 }
+#reset { padding: .45rem .7rem; background: none; border: 0; text-decoration: underline; text-underline-offset: .23em; font: inherit; color: #ffda84; min-height: 44px; cursor: pointer }
+.about { display: grid; grid-template-columns: 1fr 2fr; text-align: left; gap: 1.4rem; border-top: 1px solid var(--line); padding-block: 2rem }
+.about h2 { margin: 0; font: 700 1.28rem/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+.about p { margin: 0; color: #d4d7e3; line-height: 1.55 }
+.about p + p { margin-top: .8rem }
+.screens { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem }
+.screens img { width: 100%; height: auto; display: block; border-radius: 6% / 3% }
 .copy { max-width: 735px; margin-block: clamp(2.5rem, 6vw, 5rem); overflow-wrap: anywhere }
 .copy h1 { margin-bottom: 1.25rem }
 .copy h2 { border-top: 1px solid var(--line); padding-top: 1.65rem }
-.copy p:first-of-type { font-size: 1.1rem }
+.copy p:first-of-type { font-size: 1rem }
 .entry { max-width: 600px; margin-block: auto; padding-block: 4rem; text-align: center }
 .entry h1 { font-size: clamp(2.6rem, 5vw, 4rem) }
 .entry p { margin-block: 1.3rem }
@@ -101,16 +116,27 @@ code { display: block; font-size: 1.14rem; letter-spacing: .12em; overflow-wrap:
   .brand { font-size: 1rem; gap: .42rem }
   .brand img { width: 35px; height: 35px }
   nav { font-size: .85rem; gap: .85rem }
-  .hero { display: block; padding-block: 2.7rem 1.5rem }
-  .hero h1 { font-size: clamp(2.65rem, 12.5vw, 4.7rem) }
-  .hero .description { margin-block: 1.15rem 1.45rem }
-  figure { margin-top: 3rem }
-  figure img { height: min(133vw, 555px) }
+  .front header, .front footer, .home { width: 91% }
+  .home h1 { margin-top: 2rem }
+  .wordmark { width: 100%; filter: drop-shadow(0 3px #a85545) drop-shadow(0 2px #442437) }
+  .byline { font-size: .92rem; margin-bottom: 1.6rem }
+  .river { aspect-ratio: 2.1; width: 109.8%; margin-inline: -4.9% }
+  .bridge { width: 38% }
+  .bridge.left { left: 4% }
+  .bridge.right { right: 4% }
+  .bridge svg { width: 44% }
+  .right svg { width: 35% }
+  .bridge.gone::after { width: 39%; height: 23%; top: 38% }
+  .bridge.gone::before { font-size: .65rem }
+  .outcome { min-height: 7.7rem; font-size: .97rem; padding: 1rem .5rem .3rem }
+  .outcome strong { display: block }
+  .about { display: block; padding-block: 1.4rem }
+  .about h2 { margin-bottom: .6rem }
+  .screens { gap: .45rem }
   footer { font-size: .77rem }
 }
 @media (max-width: 360px) {
   .brand { font-size: .91rem }
   .brand img { width: 28px; height: 28px }
   nav { gap: .65rem; font-size: .8rem }
-  .hero h1 { font-size: 11.6vw }
 }
