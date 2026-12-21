@@ -22,8 +22,8 @@ a { color: var(--gold); text-underline-offset: .21em }
 a:hover { color: white }
 :focus-visible { outline: 3px solid #ffc981; outline-offset: 5px }
 header, footer, main { width: min(1120px, 88%); margin-inline: auto }
-header, footer, nav, .brand { display: flex; align-items: center }
-header, footer { justify-content: space-between; gap: .75rem; flex-wrap: wrap }
+header, nav, .brand { display: flex; align-items: center }
+header { justify-content: space-between; gap: .75rem; flex-wrap: wrap }
 header { padding: 1.15rem 0; border-bottom: 1px solid var(--line) }
 .brand {
   color: var(--ink);
@@ -33,9 +33,9 @@ header { padding: 1.15rem 0; border-bottom: 1px solid var(--line) }
 }
 .brand img { width: 43px; height: 43px; border-radius: 23%; image-rendering: pixelated }
 nav { gap: clamp(1rem, 3vw, 2rem); font-size: .92rem }
-nav a, footer a { text-decoration: none; color: var(--muted) }
+nav a { text-decoration: none; color: var(--muted) }
 nav [aria-current] { color: var(--gold) }
-footer { margin-top: auto; padding: 1.35rem 0 1.65rem; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted) }
+footer { text-align: center; margin-top: auto; padding: 1.35rem 0 1.65rem; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted) }
 h1, h2 { font-family: inherit; text-wrap: balance }
 h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.02; letter-spacing: -.05em }
 h2 { font-size: 1.21rem; line-height: 1.23; margin: 2rem 0 .45rem; letter-spacing: -.02em }
@@ -51,14 +51,12 @@ li::marker { color: var(--gold) }
 .front header, .front footer, .home { width: min(94%, 960px) }
 .front header { border: 0; padding-block: .8rem }
 .front header nav { font-weight: 500 }
-.front header nav a, .front footer a { color: #e7e7f6 }
-.front header nav a:hover, .front footer a:hover { text-decoration: underline }
+.front header nav a { color: #e7e7f6 }
+.front header nav a:hover { text-decoration: underline }
 .front footer { margin-top: 2.5rem }
 .home { text-align: center }
 .wordmark { width: min(88%, 595px); height: auto; display: block; margin-inline: auto; color: #ffefd1; filter: drop-shadow(0 5px #a85545) drop-shadow(0 3px #442437) }
-.home h1 { margin: clamp(1.75rem,4vw,3rem) 0 1.4rem }
-.byline { color: #ccd0e1; margin: 0 0 2rem; font-size: .99rem }
-.byline a { color: inherit; text-decoration-color: #83889d }
+.home h1 { margin: clamp(1.75rem,4vw,3rem) 0 clamp(1.6rem,3vw,2.25rem) }
 .river {
   position: relative; overflow: hidden; aspect-ratio: 3.45;
   background: #424a70 url("./battle.jpg") 50% 47.15% / 105% auto no-repeat;
@@ -119,7 +117,6 @@ code { display: block; font-size: 1.14rem; letter-spacing: .12em; overflow-wrap:
   .front header, .front footer, .home { width: 91% }
   .home h1 { margin-top: 2rem }
   .wordmark { width: 100%; filter: drop-shadow(0 3px #a85545) drop-shadow(0 2px #442437) }
-  .byline { font-size: .92rem; margin-bottom: 1.6rem }
   .river { aspect-ratio: 2.1; width: 109.8%; margin-inline: -4.9% }
   .bridge { width: 38% }
   .bridge.left { left: 4% }
