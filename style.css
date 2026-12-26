@@ -137,3 +137,56 @@ code { display: block; font-size: 1.14rem; letter-spacing: .12em; overflow-wrap:
   .brand img { width: 28px; height: 28px }
   nav { gap: .65rem; font-size: .8rem }
 }
+
+/* The availability line sits between the wordmark and the playable river. */
+.home h1 { margin-bottom: clamp(1.45rem, 3vw, 2rem) }
+.platforms {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto clamp(1.4rem, 3vw, 2rem);
+  gap: clamp(.85rem, 3vw, 1.65rem);
+}
+.platforms::after {
+  content: "";
+  order: 1;
+  height: 2rem;
+  width: 1px;
+  background: #44445e;
+}
+.platform {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  text-align: left;
+  column-gap: .62rem;
+  row-gap: .14rem;
+  font-size: .82rem;
+  line-height: 1.2;
+  color: #c3ccde;
+}
+.platform::before {
+  content: "";
+  grid-row: 1 / 3;
+  width: 32px;
+  height: 40px;
+  background: url("./phone.svg") no-repeat center / contain;
+  image-rendering: pixelated;
+}
+.platform strong { font-size: 1.04rem; letter-spacing: -.025em }
+.android { order: 2 }
+.android::before { background-image: url("./hourglass.svg") }
+.platforms a { text-decoration: none; color: var(--gold) }
+.platforms a strong { color: #ffda84 }
+.platforms a:hover strong { text-decoration: underline; text-underline-offset: .17em }
+.entry .platforms { margin-block: 1.9rem }
+@media (max-width: 420px) {
+  .platforms { gap: .75rem }
+  .platform { font-size: .75rem; column-gap: .42rem }
+  .platform strong { font-size: .96rem }
+  .platform::before { width: 24px; height: 30px }
+}
+@media (max-width: 315px) {
+  .platforms { flex-wrap: wrap }
+  .platforms::after { display: none }
+}
