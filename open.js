@@ -17,8 +17,8 @@ function showLink() {
   openApp.href = 'lanedark://' + (duel ? 'duel' : 'replay') + '?code=' + code;
   openApp.hidden = false;
   message.textContent = duel
-    ? 'Open Lanedark on your iPhone or enter this code in Battle a friend. Invites expire after ten minutes. Your friend must still be online.'
-    : 'Open Lanedark on your iPhone or paste this code in Replays. The game will check whether the battle is still available.';
+    ? 'Open Lanedark on your iPhone or iPad, or enter this code in Battle a friend. Invites expire after ten minutes. Your friend must still be online.'
+    : 'Open Lanedark on your iPhone or iPad, or paste this code in Replays. The game will check whether the battle is still available.';
   display.textContent = code;
 }
 window.addEventListener('hashchange', showLink);
